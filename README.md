@@ -14,7 +14,7 @@ https://github.com/BAIK-00/CyberWeatherRock-Android/releases/tag/v0.2.1
 
 ### Direct APK Download
 
-https://github.com/BAIK-00/CyberWeatherRock-Android/releases/download/v0.2.1/CyberWeatherRock-v0.2.1.apk
+[https://github.com/BAIK-00/CyberWeatherRock-Android/releases/download/v0.2.1/CyberWeatherRock-v0.2.1.apk](https://github.com/BAIK-00/CyberWeatherRock-Android/releases/download/v0.2.1/CyberWeatherRock-v0.2.1.apk)
 
 ---
 
