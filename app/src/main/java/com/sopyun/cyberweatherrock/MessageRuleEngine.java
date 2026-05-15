@@ -17,7 +17,7 @@ public class MessageRuleEngine {
         }
 
         if (w.precipitationProbabilityPercent >= 80 || w.isRainLike()) {
-            return new Result("비/소나기/이슬비", "비가 오면 비밀이 풀릴지도..?☔");
+            return new Result("비/소나기/이슬비", "비가 오면 비밀이 풀릴지도..?☔\nhttps://kr.pinterest.com/eyesonSHINee/shinee-atmos/");
         }
 
         if (w.windSpeedKmh >= 7) {
