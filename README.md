@@ -1,4 +1,4 @@
-# Cyber Weather Rock 🪨 Android
+# Cyber Weather Rock Android
 
 Fan-made Android version inspired by the SHINee Cyber Weather Rock iOS shortcut experience.
 
@@ -48,7 +48,7 @@ Recommended automation timing: morning hours ☀️
 * Renamed the `Library` tab to `Home`
 * Improved bottom navigation safe area handling
 * Prevented Android system navigation overlap issues
-* Improved small-screen / gesture-navigation usability
+* Improved small-screen and gesture-navigation usability
 * Simplified notification output to show only the final message
 * Added automation disable support
 
